@@ -45,7 +45,7 @@ a footnote.
 | Semantic model | 14 tables, 54 measures, Import mode, Power Query (M), stored as TMDL |
 | Report | 3 Power BI pages: production overview, operator statement (drill-through), data quality |
 | Validation | 9 of 9 model totals match the same totals computed in SQL |
-| Build | an empty database to a tested warehouse in 58.6 minutes (run 1, commit `299fffa8a2192f4c1e79f497a39012f842357e45`) |
+| Build | an empty database to a tested warehouse in 58.6 minutes (run 1, commit `e046bbca63fc3810c3ddf835eee520882dc25df6`) |
 
 ## Architecture
 
