@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-17T22:02:42+00:00",
+  "generated_utc": "2026-12-20T17:33:04+00:00",
   "scope": "dw.fact_production_monthly, PUF counties only (dim_county.is_puf_county = 1), all months",
   "last_full_year": 2025,
   "boe_convention": "1 BBL = 1 BOE; 6 MCF = 1 BOE",
