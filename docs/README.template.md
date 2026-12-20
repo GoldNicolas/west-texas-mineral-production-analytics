@@ -37,7 +37,7 @@ a footnote.
 | Source | RRC Production Data Query dump, `{{source.file}}` ({{source.bytes|,}} bytes), RRC extract of {{source.rrc_extract_date}} |
 | Counties | {{scope.county_count}}, holding {{scope.puf_acres|,}} PUF acres per University Lands' county map |
 | Period | {{scope.first_month}} to {{scope.last_month}} ({{scope.span_years}} years) |
-| Rows landed | {{rows.county_lease_rows_landed|,}} county-lease-month rows (of {{rows.county_lease_rows_in_dump|,}} statewide) and {{rows.lease_total_rows_landed|,}} lease-month totals |
+| Rows landed | {{rows.county_lease_rows_landed|,}} county-lease-month rows (of {{rows.county_lease_rows_in_dump|,}} statewide), {{rows.county_lease_rows_in_puf_counties|,}} of them in the 19 counties; the rest are neighboring-county rows of leases that cross a county line. Plus {{rows.lease_total_rows_landed|,}} lease-month totals |
 | Fact rows | {{rows.fact_rows|,}}, of which {{rows.fact_rows_puf_counties|,}} in PUF counties (the model's scope) |
 | Leases and operators | {{entities.leases_with_puf_production|,}} leases and gas wells, {{entities.operators_with_puf_production|,}} operators with PUF-county production |
 | Data quality | {{data_quality.rule_count}} rules; {{data_quality.tests}} assertion tests on every build |

@@ -37,7 +37,7 @@ a footnote.
 | Source | RRC Production Data Query dump, `PDQ_DSV.zip` (3,734,056,883 bytes), RRC extract of 2026-11-14 |
 | Counties | 19, holding 2,104,773 PUF acres per University Lands' county map |
 | Period | 1993-01 to 2026-09 (33.75 years) |
-| Rows landed | 12,096,600 county-lease-month rows (of 77,440,913 statewide) and 12,182,099 lease-month totals |
+| Rows landed | 12,096,600 county-lease-month rows (of 77,440,913 statewide), 12,013,982 of them in the 19 counties; the rest are neighboring-county rows of leases that cross a county line. Plus 12,182,099 lease-month totals |
 | Fact rows | 21,256,956, of which 21,094,598 in PUF counties (the model's scope) |
 | Leases and operators | 57,576 leases and gas wells, 3,854 operators with PUF-county production |
 | Data quality | 9 rules; 11 assertion tests on every build |
