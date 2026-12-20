@@ -107,7 +107,12 @@ members' sizes in the zip directory). Nothing was extracted to disk; the ingest
 script (`scripts/ingest/filter_dump.py`) streams each member out of the zip and
 writes in-scope lines verbatim to `data/filtered/`:
 
-* `OG_COUNTY_LEASE_CYCLE`: rows whose `COUNTY_NO` is one of the nineteen counties.
+* `OG_COUNTY_LEASE_CYCLE`: every county row of a lease that reports in at least
+  one of the nineteen counties. A lease that crosses a county line keeps its
+  rows for the neighboring county too, so its county split can be reconciled
+  against the lease total. Those rows are marked out of scope
+  (`dw.dim_county.is_puf_county = 0`) and never counted in the PUF-county
+  figures.
 * `OG_LEASE_CYCLE`: rows for every lease that appears in the rows above, so the
   county split can be reconciled against lease totals.
 * Reference tables copied whole: `GP_COUNTY`, `GP_DISTRICT`,
